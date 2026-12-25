@@ -1,8 +1,38 @@
 
+1. 打小怪血
+ 偷襲 > 鬼魅 > 絞喉 > 出血 
+或
+ 偷襲 > 出血 > 鬼魅 > 絞喉 
+等回能
+死印
+刺擊 > 出血 
+剔骨
+
+2. pvp或王戰
+絞喉 >  出血 > 刺擊 
+割裂
+出血 > 出血
+死印
+刺擊 > 鬼魅 > 伏擊 > 剔骨
+
+
+
+
+
+爆發用
 #showtooltip
+/startattack [nostealth]
+/cast [mod:alt] 背刺
+/cast [nomod,stealth] 伏擊
+/castsequence [nomod,nostealth] reset=7 鬼魅攻擊, 伏擊
 
-/cast [stealth] 偷襲; [mod:shift] 絞喉
+起手用
+#showtooltip
+/startattack [nostealth]
+/cast [stealth] 絞喉
+/castsequence [nostealth] reset=7 鬼魅攻擊, 絞喉
 
-/castsequence [nostealth,nomod] reset=combat/target/15 鬼魅攻擊, 絞喉
 
-/startattack
+#showtooltip 死亡印記
+/cast 死亡印記
+/cast 預謀
