@@ -34,7 +34,8 @@
 /startattack [nostealth]
 /cast [mod:alt] 背刺
 /cast [nomod,stealth] 伏擊
-/castsequence [nomod,nostealth] reset=7 鬼魅攻擊, 伏擊
+/cast [nomod,nostealth] 鬼魅攻擊
+/cast [nomod,nostealth] 伏擊
 ```
 
 ### 起手巨集
