@@ -51,7 +51,7 @@
 #showtooltip
 /startattack [nostealth]
 /cast [stealth] 絞喉
-/castsequence [nostealth] reset=7 鬼魅攻擊, 絞喉
+/castsequence [nostealth] reset=7/target 鬼魅攻擊, 絞喉
 ```
 
 ### 死亡印記巨集
