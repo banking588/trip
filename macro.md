@@ -66,7 +66,7 @@
 
 ```text
 #showtooltip
-/dismount [mounted,mod:shift]
+/dismount [mounted]
 /cast [nomounted,outdoors,nocombat,mod:shift] 你的坐騎名稱
-/cast [nomod] 潛行
+/cast [nomod] !潛行
 ```
