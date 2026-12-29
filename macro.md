@@ -53,3 +53,12 @@
 /cast 死亡印記
 /cast 預謀
 ```
+
+### 上下馬和潛行巨集
+
+```text
+#showtooltip
+/dismount [mounted,mod:shift]
+/cast [nomounted,outdoors,nocombat,mod:shift] 你的坐騎名稱
+/cast [nomod] 潛行
+```
