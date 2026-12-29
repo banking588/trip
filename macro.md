@@ -37,6 +37,14 @@
 /castsequence [nomod,nostealth] reset=7 鬼魅攻擊, 伏擊
 ```
 
+#### 另一版本
+
+```text
+#showtooltip
+/startattack [nostealth]
+/cast [mod:ctrl] 背刺; [stealth] 伏擊; [mod:shift] 伏擊; 鬼魅攻擊
+```
+
 ### 起手巨集
 
 ```text
